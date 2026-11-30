@@ -45,6 +45,12 @@ export function SiteFooter() {
       </div>
       <div className="section-shell footer-bottom">
         <span>© 2026 Magic Vision Photography. All rights reserved.</span>
+        <span className="footer-credit">
+          Designed &amp; Developed with <span aria-label="love">❤️</span> by{" "}
+          <a href="https://leoapex.com/" target="_blank" rel="noreferrer">
+            LEOAPEX
+          </a>
+        </span>
         <a href="#top">Back to top ↑</a>
       </div>
     </footer>
